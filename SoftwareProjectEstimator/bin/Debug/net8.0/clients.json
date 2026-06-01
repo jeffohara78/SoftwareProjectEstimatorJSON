@@ -1,0 +1,14 @@
+[
+  {
+    "ClientId": 1001,
+    "ClientName": "John\u0027s Auto Care",
+    "ContactEmail": "Johnhenry11@gmail.com",
+    "BusinessType": "Automotive"
+  },
+  {
+    "ClientId": 1002,
+    "ClientName": "Protocol Cyber",
+    "ContactEmail": "Cyberprotect@hotmail.com",
+    "BusinessType": "Cybersecurity for small businesses"
+  }
+]

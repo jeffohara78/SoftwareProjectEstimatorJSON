@@ -1,0 +1,14 @@
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.AssemblyInfoInputs.cache
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.AssemblyInfo.cs
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.csproj.CoreCompileInputs.cache
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\bin\Debug\net8.0\SoftwareProjectEstimator.exe
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\bin\Debug\net8.0\SoftwareProjectEstimator.deps.json
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\bin\Debug\net8.0\SoftwareProjectEstimator.runtimeconfig.json
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\bin\Debug\net8.0\SoftwareProjectEstimator.dll
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\bin\Debug\net8.0\SoftwareProjectEstimator.pdb
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.dll
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\refint\SoftwareProjectEstimator.dll
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.pdb
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\SoftwareProjectEstimator.genruntimeconfig.cache
+C:\Users\Jeff\source\repos\SoftwareProjectEstimator\SoftwareProjectEstimator\obj\Debug\net8.0\ref\SoftwareProjectEstimator.dll

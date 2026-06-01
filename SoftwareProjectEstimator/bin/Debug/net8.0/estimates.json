@@ -1,0 +1,17 @@
+[
+  {
+    "EstimateId": 5001,
+    "ClientId": 1002,
+    "ProjectName": "Cybersecurity assessment",
+    "ProjectType": "Cybersecurity Assessment",
+    "Status": "Approved",
+    "DateCreated": "2026-06-01T14:33:32.2566508-07:00",
+    "Items": [
+      {
+        "WorkDescription": "Security review",
+        "EstimatedHours": 4.5,
+        "HourlyRate": 50.00
+      }
+    ]
+  }
+]
